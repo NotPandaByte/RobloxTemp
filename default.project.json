@@ -1,0 +1,33 @@
+{
+  "name": "Resonance",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "rojo": {
+        "$path": "src/ReplicatedStorage"
+      }
+    },
+    "ServerScriptService": {
+      "rojo": {
+        "$path": "src/ServerScripts"
+      }
+    },
+    "ServerStorage": {
+      "rojo": {
+        "$path": "src/ServerStorage"
+      }
+    },
+    "StarterPlayer": {
+      "StarterPlayerScripts": {
+        "rojo": {
+          "$path": "src/StarterPlayerScripts"
+        }
+      },
+      "StarterCharacterScripts": {
+        "rojo": {
+          "$path": "src/Character"
+        }
+      }
+    }
+  }
+}
